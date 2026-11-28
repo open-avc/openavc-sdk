@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/open-avc/openavc",
-  "core_head": "da7ecf7944ec8019d5a163c934e03565bba2c949",
+  "core_head": "193cf6b8390284e6103124a03902f204c77dd939",
   "files": {
     "__init__.py": {
       "sha256": "da6420723411b11727e17835b82ff14fd61d65de470665d9c5260d422266fdbc"
@@ -99,7 +99,7 @@
       "sha256": "517aa5e793d93704c29dd2f48842603e4c255c0dfd6edeb19473831e1ffff85c"
     },
     "drivers/reply_rule.py": {
-      "sha256": "b869ff85585336e94dcbc485450ee3daae2f578da92b0967ebabee39a0a871da"
+      "sha256": "76b496f328373f5a7d43e4f55cbf38dc1b10778b8918c780d2c5fb90f0500cd5"
     },
     "drivers/response_rule_checks.py": {
       "sha256": "d7c216c2e7f6e928d328a0a36c127ca9fcdeec9197c7211c5ae265e568569234"

@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/open-avc/openavc",
-  "core_head": "0cacb9a1189ec1b7eee7f9d83091d31216e9e4ac",
+  "core_head": "bb9c48274a87441bdf913ea90a949a98d44db1a4",
   "files": {
     "__init__.py": {
       "sha256": "da6420723411b11727e17835b82ff14fd61d65de470665d9c5260d422266fdbc"
@@ -45,7 +45,7 @@
       "sha256": "65f5c65b4716804c641f9caff342094e473a69323ddc0ed9d5466cdf20fd278d"
     },
     "drivers/declared_names.py": {
-      "sha256": "ac28f2e9e6b7f7dec10d41be27ee1ddb1537823ae255217e2a158378118a05ff"
+      "sha256": "a8cce814d8754f788894c32b349e26cf155b986b4b48edb51a249b95c7e05e8c"
     },
     "drivers/discovery_block.py": {
       "sha256": "0d75cec4b72b0cf8ac49b262ace29031f24b566c9b6523c8ac1ad14a1e887f1c"
@@ -132,7 +132,7 @@
       "sha256": "8ef3638366a0b35af61cbe4897ab6fae390b99d73ad0e648255b85b4e56a6996"
     },
     "drivers/spec.py": {
-      "sha256": "09485eb078bb9c18d16499582234c46b3b119015fae38e810c0b484d1236b76e"
+      "sha256": "19a7357d34fcd2ee81d0f8785437df66764856c9aa2d995e9db88c49ff2fdb55"
     },
     "drivers/state_variable_checks.py": {
       "sha256": "1984c2ab8e621415098866c9d553e16dcb7099c227fdec990c81ec77b988c243"

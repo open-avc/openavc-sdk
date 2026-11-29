@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/open-avc/openavc",
-  "core_head": "4603a5d28338d3b80041576991c0b0eb736a5d42",
+  "core_head": "0cacb9a1189ec1b7eee7f9d83091d31216e9e4ac",
   "files": {
     "__init__.py": {
       "sha256": "da6420723411b11727e17835b82ff14fd61d65de470665d9c5260d422266fdbc"

@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/open-avc/openavc",
-  "core_head": "272ca3cffc4538c5f2a5e0c018a1dfea77af2c34",
+  "core_head": "80f4c69ba67666bd9e02e2e41d794e7b2761c67c",
   "files": {
     "__init__.py": {
       "sha256": "da6420723411b11727e17835b82ff14fd61d65de470665d9c5260d422266fdbc"
@@ -167,6 +167,6 @@
   },
   "dns_sources": {
     "openavc/discovery/mdns_scanner.py": "69a204a94681c822ca07876e7982faeeac5061fbecb9966e7d12ff85ca7e1b7d",
-    "openavc/discovery/mdns_advertiser.py": "2a7c096e35c1b4ae5f718f1fbac3c6e73a32011601d26fed232183570e5ba175"
+    "openavc/discovery/mdns_advertiser.py": "ce975060cbfa87fa19b38615dc82bb619cdac75a4f26fd936e5b317317565558"
   }
 }

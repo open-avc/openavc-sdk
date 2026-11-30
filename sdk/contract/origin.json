@@ -1,6 +1,6 @@
 {
   "repository": "https://github.com/open-avc/openavc",
-  "core_head": "f6f80ad239d6aa46c0e51133d74a9bb3b5eb3c78",
+  "core_head": "7e432e0cc412246524b305949933ddc290749577",
   "files": {
     "__init__.py": {
       "sha256": "da6420723411b11727e17835b82ff14fd61d65de470665d9c5260d422266fdbc"
@@ -33,7 +33,7 @@
       "sha256": "fb6ceaf715a69e29b31557b11c593d490f7a97bb44f512daa590e7026373e4f9"
     },
     "drivers/command_checks.py": {
-      "sha256": "be988d0f6175fbcb53fb574a8793314aeb8fd997736955f05b1bce91b9f48e7f"
+      "sha256": "3f8d140b1f847a623c0f903a1fe09221c7454448067fed9cf9814091a53adda0"
     },
     "drivers/command_form.py": {
       "sha256": "bde7ec4206ad09193030a31bd6481268fafd754a164699eae4db972592f59236"
@@ -45,7 +45,7 @@
       "sha256": "65f5c65b4716804c641f9caff342094e473a69323ddc0ed9d5466cdf20fd278d"
     },
     "drivers/declared_names.py": {
-      "sha256": "a8cce814d8754f788894c32b349e26cf155b986b4b48edb51a249b95c7e05e8c"
+      "sha256": "80325971dc629f2def6ea6a139e194802cb24ea861e0eec03a21b8798c410160"
     },
     "drivers/discovery_block.py": {
       "sha256": "0d75cec4b72b0cf8ac49b262ace29031f24b566c9b6523c8ac1ad14a1e887f1c"
@@ -57,13 +57,13 @@
       "sha256": "2de05a2e79aa25dbb9061f18cfddfd1b6995e5d852fb77d77b532d355bfb0837"
     },
     "drivers/driver_model.py": {
-      "sha256": "c340b1d3ceb5dea5c66fb211f4907c1e911c53a209d2f7788245b036e84a1387"
+      "sha256": "bd650ea6d2fcbc0c4ed2a59da69ee7b671967cfaf8ec115b9685fb7ef0c03d83"
     },
     "drivers/driver_warnings.py": {
       "sha256": "d297b0ec609a60b740bf42cbf01b35d3c258d6095e3864267a74708d80f8b36b"
     },
     "drivers/enum_options.py": {
-      "sha256": "fb1df04077c653ffa50d070332977c4ad2c2a023d839a57ad3387d7e26b61d65"
+      "sha256": "e873bc4481e8cd3096bd5c61e4c439f5613c41a4c56bd1600db3ca2f3e497fb2"
     },
     "drivers/equipment_protocol.py": {
       "sha256": "c86b70f11676d824fd6506efec993369cec73c8eb95c24a6ff5ff76f11d3ed39"
@@ -153,7 +153,7 @@
       "sha256": "18fc888a92e4f594618dfb28257c7b194ad7ec7a67748432b638a7bf106044f0"
     },
     "drivers/yaml_text.py": {
-      "sha256": "91b8591a3667f7c4ef9ee4fd1dc6732a81f01bc081b7e50a695bceaabc92a448"
+      "sha256": "172d9864952c78dd3b614d8363b6a543601ef062c6a88e4bd9b5d4cc82e524b5"
     },
     "utils/__init__.py": {
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"

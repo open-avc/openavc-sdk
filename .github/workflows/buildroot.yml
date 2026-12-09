@@ -53,7 +53,7 @@ jobs:
       matrix:
         target: [aarch64, x86_64]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: Install host tools
         run: |
           sudo apt-get update
@@ -79,7 +79,7 @@ jobs:
           python3 examples/linux/buildroot/export.py --buildroot-output build/firmware --out build/exported
           tar -czf build/firmware-example.tar.gz -C build/exported .
           sha256sum build/firmware-example.tar.gz > build/firmware-example.tar.gz.sha256
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()
         with:
           name: buildroot-${{ matrix.target }}
@@ -107,7 +107,7 @@ jobs:
             runner: ubuntu-24.04
     runs-on: ${{ matrix.runner }}
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         with:
           name: buildroot-${{ matrix.target }}
           path: build
@@ -157,7 +157,7 @@ jobs:
               sudo install -o "$(id -u)" -g "$(id -g)" -m 0600 "$report" "build/product-reports/$name/report.json"
             fi
           done
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()
         with:
           name: buildroot-run-${{ matrix.target }}

@@ -1,5 +1,9 @@
 # OpenAVC SDK
 
+> **On hold.** Development of the OpenAVC SDK is paused, so this repository is
+> read-only for now. Everything in it stays available, and development may
+> resume later.
+
 Connect your product's hardware to [OpenAVC](https://github.com/open-avc/openavc),
 and optionally include the full control system in your firmware.
 
